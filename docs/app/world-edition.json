@@ -1,0 +1,2316 @@
+{
+ "seen": [
+  "17641e6",
+  "mzb7nn",
+  "nnyydk",
+  "1ce4zqd",
+  "1j7mi1",
+  "8xx3o7",
+  "89elcw",
+  "1polrqo",
+  "1s2efq0",
+  "12gs493",
+  "yzsq8n",
+  "1mj6nh5",
+  "bm0zvm",
+  "1b5fhvu",
+  "1v85ons",
+  "xjbnhp",
+  "19vac8u",
+  "57k6bi",
+  "cnd64j",
+  "1gr31tz",
+  "1fx2hsj",
+  "12i3j40",
+  "jpw8nx",
+  "12stzl",
+  "1qj5uv7",
+  "9royps",
+  "1x97u6z",
+  "ue9ru8",
+  "dvqxj3",
+  "cg6x8g",
+  "1hizpjg",
+  "1ta3ri4",
+  "1vxqzaz",
+  "bmzaaw",
+  "3jxz1h",
+  "119sc2l",
+  "1d1qa5y",
+  "1qj8imo",
+  "usdoan",
+  "1pdefz0",
+  "55wtdl",
+  "136l4cp",
+  "io1jwu",
+  "15r0dqz",
+  "62lybs",
+  "wj2wvp",
+  "py8f7d",
+  "66c41v",
+  "1df7380",
+  "10qd16v",
+  "kcwotu",
+  "19qpiz6",
+  "zffsy5",
+  "1nq2tnb",
+  "1tu5wdf",
+  "1ijui0v",
+  "emwjhf",
+  "tgy196",
+  "1xygajc",
+  "1urghmx",
+  "1dbqkbv",
+  "ejd96h",
+  "gb9hr3",
+  "185pc1p",
+  "1w2e4ea",
+  "15pb4rx",
+  "vyxfte",
+  "9j8rwx",
+  "7vo18f",
+  "pncftc"
+ ],
+ "format": 1,
+ "date": "2026-12-07",
+ "issue": 13,
+ "rev": "2026-12-07T12:09:04.258Z",
+ "sampled": 890,
+ "method": [
+  "This edition was built by counting. The feeds of 890 outlets were read, headlines about the same event were grouped, and a story is big when separate outlets report it. The cover story is the one reported by the most outlets. Nobody hand-picks it.",
+  "Every edition has the same sections in the same order: Home, World, Business, Science & Health, Tech, Culture, Explainer, Sport, Food, Nature & Environment, Life, From the archive, Obituary, Long read, Ideas, Back page. Each has a fixed number of places and a rule for what belongs in it. A section runs short on a quiet day, and its places may then go to a section with more to say. No outlet is printed more than twice in an edition.",
+  "Every story was opened and read before it was printed. A story that could not be read, that is behind a paywall or a sign-in, or that has fewer than three paragraphs or 120 words was dropped and its place left empty rather than filled with a hollow page.",
+  "Every headline is the publisher’s own and opens the publisher’s story; only a label or the outlet’s name hung on the end is taken off. A summary line is the publisher’s own from its feed, unless it is marked as written by a machine. A photograph is the publisher’s, and each one is looked at before it is printed. Four things are made by a machine and each is labelled where it appears: a one-line summary of a story several outlets reported, written only from their headlines and feed summaries, with every name and number checked against them, which Settings can switch off; the short note on the Obituary page saying who the person was, put together from that publisher’s obituary and Wikipedia’s summary; a drawing on a page with no photograph; and a figure or a line from the story set large, which is checked word for word against the story.",
+  "One link per story, to an outlet that lets you read it. The app never goes past a paywall or meter and never keeps a publisher’s story on a server.",
+  "Two editions a day, morning and evening. An edition is not changed after it is published except to add pictures once they have been looked at, or to correct it. No opinion columns, no games, no weather.",
+  "Within a section, the reading order of the stories after the first was arranged by an editing model, for rhythm. It added no story and removed none."
+ ],
+ "editions": [
+  {
+   "id": "us",
+   "name": "US Edition",
+   "regions": [
+    "US"
+   ],
+   "fallback": true,
+   "cover": {
+    "lead": [
+     0,
+     1
+    ],
+    "mood": "ordinary",
+    "shape": "tri",
+    "accent": null,
+    "photo": null,
+    "logo": "top",
+    "photoNote": "No photograph of the lead story could be printed, so the cover carries a drawing made for it by a machine and looked at before it was printed.",
+    "draw": {
+     "url": "we-art/ieeulk-c.jpg",
+     "w": 1230,
+     "h": 738
+    }
+   },
+   "sections": [
+    {
+     "name": "Home",
+     "places": 5,
+     "stories": [
+      {
+       "t": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes south",
+       "o": "NBC News",
+       "l": "https://www.nbcnews.com/weather/tornadoes/tornado-injures-least-25-arkansas-dangerous-storm-system-pushes-south-rcna613237",
+       "n": 4,
+       "sum": "A tornado struck Siloam Springs in northwestern Arkansas on Sunday, injuring at least 25 people and destroying or damaging more than 200 buildings.",
+       "sumN": 5,
+       "fmt": "news",
+       "tags": [
+        "Arkansas tornado",
+        "Severe weather"
+       ],
+       "also": [
+        "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+        "Tornado leaves trail of destruction in Arkansas"
+       ],
+       "dek": "A strong tornado whipped through a small city in northwestern Arkansas Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people…",
+       "pq": "I was pretty mesmerized — I always wanted to see a tornado, and I got a front row seat.",
+       "lv": 2,
+       "tools": {
+        "nums": [
+         {
+          "n": "at least 25",
+          "what": "Minimum number of people hurt by the tornado"
+         },
+         {
+          "n": "more than 200",
+          "what": "Number of buildings destroyed or damaged"
+         }
+        ]
+       },
+       "photo": {
+        "url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-760w,f_avif,q_auto:best/rockcms/2026-12/261207-arkansas-mb-0809-8d893b.jpg",
+        "credit": "NBC News",
+        "w": 760,
+        "h": 507,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "people": false,
+        "q": 4
+       }
+      },
+      {
+       "t": "F-16 crashed in the Mid-East after ‘incorrect targeting’ by another US aircraft, military says",
+       "o": "Straits Times",
+       "l": "https://www.straitstimes.com/world/united-states/us-military-says-f-16-went-down-in-the-mid-east-after-incorrect-targeting-by-another-us-aircraft",
+       "n": 19,
+       "fmt": "news",
+       "tags": [
+        "Strait of Hormuz",
+        "F-16",
+        "US military"
+       ],
+       "br": "F-16 crashed in the Mid-East | after ‘incorrect targeting’ | by another US aircraft, military says",
+       "tools": {
+        "terms": [
+         {
+          "w": "Strait of Hormuz",
+          "means": "A narrow waterway between Iran and Oman through which a large share of the world's oil shipments pass."
+         },
+         {
+          "w": "F-16",
+          "means": "A single-engine supersonic fighter jet built in the US and flown by many air forces."
+         }
+        ]
+       }
+      },
+      {
+       "t": "Congress faces crunch time for government funding",
+       "o": "Semafor",
+       "l": "https://www.semafor.com/article/12/07/2026/congress-faces-crunch-time-for-government-funding",
+       "n": 2,
+       "fmt": "news",
+       "tags": [
+        "Government shutdown",
+        "Congress"
+       ],
+       "also": [
+        "Funding crunch time"
+       ],
+       "dek": "Lawmakers are staring down a Friday government funding deadline to avert a shutdown. Some have floated a year-end megabill that would hitch funding to annual defense…",
+       "pq": "I’m coming from a state where they just do it. They ram it down our throats all the time with no remorse.",
+       "art": {
+        "url": "we-art/d71oqe.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      },
+      {
+       "t": "GOP midterm losses mean new openings and risks for potential 2028 presidential candidates",
+       "o": "PBS NewsHour",
+       "l": "https://www.pbs.org/newshour/politics/gop-midterm-losses-mean-new-openings-and-risks-for-potential-2028-presidential-candidates",
+       "n": 3,
+       "fmt": "analysis",
+       "tags": [
+        "2028 election",
+        "Republican Party"
+       ],
+       "also": [
+        "Republican midterm losses bring new openings – and risks – for 2028 US presidential candidates"
+       ],
+       "dek": "Sensing an opening, politicians who had previously demurred or tiptoed around pursuing their ambitions are now reconsidering their options.",
+       "pq": "Three months ago JD Vance was the prohibitive favorite: Sitting VP, got all the advantages. And then November happens.",
+       "lv": 2,
+       "br": "GOP midterm losses mean new openings | and risks for potential 2028 presidential candidates",
+       "photo": {
+        "url": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-01T184759Z_2103981198_RC26ZOA3UPZO_RTRMADP_3_USA-VANCE-1024x683.jpg",
+        "credit": "PBS NewsHour",
+        "w": 1024,
+        "h": 683,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "q": 2
+       }
+      },
+      {
+       "t": "Calls for accountability rise after San Antonio ICE shooting",
+       "o": "Axios",
+       "l": "https://www.axios.com/local/san-antonio/2026/12/06/san-antonio-ice-shooting-jose-marcos-izaguirre",
+       "n": 4,
+       "fmt": "news",
+       "tags": [
+        "ICE",
+        "San Antonio"
+       ],
+       "sofar": [
+        "Saturday: A man was in surgery after being shot by an ICE agent in San Antonio.",
+        "Sunday: A lawyer said the man shot by an ICE officer was in critical condition."
+       ],
+       "sofarFrom": [
+        "2026-12-05",
+        "2026-12-06"
+       ]
+      },
+      {
+       "t": "Fraud, Politics and the Vilification of Immigrants: What Really Happened in Ohio’s Medicaid System?",
+       "o": "ProPublica",
+       "l": "https://www.propublica.org/article/medicaid-fraud-ohio-somali-home-healthcare",
+       "why": "The only outlet checked that carried it",
+       "fmt": "feature",
+       "tags": [
+        "Ohio",
+        "Medicaid",
+        "Immigration"
+       ],
+       "photo": {
+        "url": "https://www.propublica.org/wp-content/uploads/2026/12/20261001-McGarvey-Ohio-Health-Fraud-0285-1_maxHeight_3000_maxWidth_3000.jpg?resize=1600%2C1067",
+        "credit": "ProPublica",
+        "w": 1600,
+        "h": 1067,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "people": false,
+        "q": 3,
+        "cover": false
+       },
+       "inline": [
+        {
+         "url": "https://www.propublica.org/wp-content/uploads/2026/12/20261001-McGarvey-Ohio-Health-Fraud-0223-1_maxHeight_3000_maxWidth_3000.jpg?resize=1600%2C1067",
+         "credit": "ProPublica",
+         "w": 1600,
+         "h": 1067,
+         "clear": [
+          "logo",
+          "text",
+          "child",
+          "body",
+          "grief",
+          "mugshot"
+         ],
+         "by": "Claude, looked at each one",
+         "people": false,
+         "q": 3,
+         "after": 21
+        },
+        {
+         "url": "https://www.propublica.org/wp-content/uploads/2026/12/20261001-McGarvey-Ohio-Health-Fraud-0009-1_maxHeight_3000_maxWidth_3000.jpg?resize=1600%2C2400",
+         "credit": "ProPublica",
+         "w": 1600,
+         "h": 2400,
+         "clear": [
+          "logo",
+          "text",
+          "child",
+          "body",
+          "grief",
+          "mugshot"
+         ],
+         "by": "Claude, looked at each one",
+         "people": false,
+         "q": 2,
+         "after": 44
+        },
+        {
+         "url": "https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-2300641724_maxHeight_3000_maxWidth_3000.jpg?resize=1600%2C1067",
+         "credit": "ProPublica",
+         "w": 1600,
+         "h": 1067,
+         "clear": [
+          "logo",
+          "text",
+          "child",
+          "body",
+          "grief",
+          "mugshot"
+         ],
+         "by": "Claude, looked at each one",
+         "q": 3,
+         "after": 56
+        },
+        {
+         "url": "https://www.propublica.org/wp-content/uploads/2026/12/20261001-McGarvey-Ohio-Health-Fraud-0824_maxHeight_3000_maxWidth_3000.jpg?resize=1600%2C1067",
+         "credit": "ProPublica",
+         "w": 1600,
+         "h": 1067,
+         "clear": [
+          "logo",
+          "text",
+          "child",
+          "body",
+          "grief",
+          "mugshot"
+         ],
+         "by": "Claude, looked at each one",
+         "people": false,
+         "q": 4,
+         "after": 66
+        }
+       ]
+      }
+     ],
+     "mood": "urgent"
+    },
+    {
+     "name": "World",
+     "places": 5,
+     "stories": [
+      {
+       "t": "Thousands take to Mexico's streets to protest electoral rules",
+       "o": "France 24",
+       "l": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
+       "n": 3,
+       "fmt": "news",
+       "tags": [
+        "Mexico",
+        "Protests",
+        "Elections"
+       ],
+       "also": [
+        "Thousands flood Mexico streets in protest over election rules"
+       ],
+       "photo": {
+        "url": "https://s.france24.com/media/display/ab44269c-f1b3-11f1-bed3-bb901a9e300d/w:1024/p:16x9/AFP-20261206-AA-06122026-3075707-v1-HighRes-DemonstratorsMarchInMexicoCityToDem.jpg",
+        "credit": "France 24",
+        "w": 1024,
+        "h": 576,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "people": false,
+        "q": 4
+       },
+       "dek": "Thousands marched Sunday in Mexico City and nationwide demanding the appointment of an independent electoral authority ahead of Mexico's pivotal legislative elections…",
+       "pq": "It has become an instrument they can use to prolong their hold ⁠on power.",
+       "lv": 1
+      },
+      {
+       "t": "US military kills 2 in strike on alleged drug boat in Caribbean",
+       "o": "The Guardian World",
+       "l": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+       "n": 7,
+       "fmt": "news",
+       "tags": [
+        "Caribbean boat strikes",
+        "US military"
+       ],
+       "also": [
+        "U.S. military kills 2 people in strike on alleged drug boat",
+        "US military kills 2 in latest strike on suspected drug boat in Caribbean",
+        "US military kills 2 in Caribbean boat strike",
+        "US military says strike on alleged drug boat in Caribbean killed two, pushing death toll to at least 248"
+       ],
+       "dek": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused…"
+      },
+      {
+       "t": "U.S.-Registered Government Plane Leaves Moscow After Brief Stop",
+       "o": "The Moscow Times",
+       "l": "https://www.themoscowtimes.com/2026/12/06/u-s-registered-government-plane-leaves-moscow-after-brief-stop-a812462",
+       "n": 3,
+       "fmt": "news",
+       "tags": [
+        "Moscow",
+        "US Department of Justice"
+       ],
+       "also": [
+        "US-registered government plane lands in Moscow without announced visit, flight data show"
+       ],
+       "dek": "US-registered government plane leaves Moscow after brief stop, flight data show Reuters",
+       "art": {
+        "url": "we-art/ntclxw.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      }
+     ],
+     "mood": "plain"
+    },
+    {
+     "name": "Business",
+     "places": 3,
+     "stories": [
+      {
+       "t": "UN raises 2027 aid appeal to $37 billion as Ebola and strong El Niño fuel needs",
+       "o": "BusinessWorld Online",
+       "l": "https://bworldonline.com/world/2026/12/07/799231/un-raises-2027-aid-appeal-to-37-billion-as-ebola-and-strong-el-nino-fuel-needs/",
+       "n": 3,
+       "sum": "The United Nations said on Monday it is seeking $37 billion in aid for 2027, raising its target because of rising costs and humanitarian needs, including Ebola and El Niño.",
+       "sumN": 2,
+       "fmt": "news",
+       "tags": [
+        "UN aid appeal",
+        "Ebola",
+        "El Niño"
+       ],
+       "also": [
+        "UN raises 2027 aid appeal to US$37 billion as Ebola, El Nino fuel needs"
+       ],
+       "dek": "GENEVA — The United Nations (UN) aid branch said on Monday it is seeking $37 billion in 2027, raising its target due to both rising costs and humanitarian needs…",
+       "pq": "The last two years have been dominated by funding cuts, insecurity, crippling restrictions on humanitarian access and rising costs, and the consequences have been tragic for millions of people.",
+       "lv": 0,
+       "br": "UN raises 2027 aid appeal to $37 billion | as Ebola and strong El Niño fuel needs",
+       "tools": {
+        "terms": [
+         {
+          "w": "El Niño",
+          "means": "A periodic warming of Pacific Ocean waters that changes weather worldwide, causing floods and droughts."
+         },
+         {
+          "w": "Ebola",
+          "means": "A severe, often deadly viral illness spread through contact with bodily fluids, causing fever and bleeding."
+         }
+        ]
+       },
+       "art": {
+        "url": "we-art/l39y0h.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      },
+      {
+       "t": "UK watchdogs set 2028 deadline for tokenised markets overhaul",
+       "o": "City A.M.",
+       "l": "https://www.cityam.com/uk-watchdogs-set-2028-deadline-for-tokenised-markets-overhaul/",
+       "n": 2,
+       "fmt": "news",
+       "tags": [
+        "Tokenised assets",
+        "UK financial regulation"
+       ],
+       "dek": "The UK’s top financial watchdogs have published an 18-point roadmap to transition digital assets from experimental sandboxes into mainstream financial markets by 2028.",
+       "pq": "We need to quickly move beyond pilots and experimentation to commercially viable markets where tokenised assets can be issued, traded, financed and used as collateral at scale.",
+       "lv": 2,
+       "tools": {
+        "nums": [
+         {
+          "n": "18-point",
+          "what": "Size of the published roadmap"
+         },
+         {
+          "n": "2028",
+          "what": "Deadline for moving digital assets into mainstream markets"
+         }
+        ],
+        "terms": [
+         {
+          "w": "tokenised",
+          "means": "Represented as a digital token on a blockchain, such as a share or bond."
+         }
+        ]
+       },
+       "art": {
+        "url": "we-art/2tiuuo.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      },
+      {
+       "t": "Old wealth, new bets: A changing investment vista for India's family fortunes",
+       "o": "Forbes India",
+       "l": "https://www.forbesindia.com/business/old-wealth-new-bets-a-changing-investment-vista-for-indias-family-fortunes-article/3001419",
+       "why": "The only outlet checked that carried it",
+       "fmt": "feature",
+       "tags": [
+        "India",
+        "Family wealth",
+        "Startups"
+       ],
+       "dek": "For Anirudh Damani, managing partner at Artha Venture Fund, convincing his father and seasoned investor Ashok K Damani for capital to invest in startups did not come easy.",
+       "art": {
+        "url": "we-art/kiaqnh.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      }
+     ],
+     "mood": "plain"
+    },
+    {
+     "name": "Science & Health",
+     "places": 3,
+     "stories": [
+      {
+       "t": "Scientists Engineered a Gut Bacterium to Help Fight Fatty Liver Disease",
+       "o": "ScienceAlert",
+       "l": "https://www.sciencealert.com/scientists-engineered-a-gut-bacterium-to-help-fight-fatty-liver-disease",
+       "n": 2,
+       "fmt": "news",
+       "tags": [
+        "Fatty liver disease",
+        "Gut bacteria"
+       ],
+       "also": [
+        "A common vitamin could help fight fatty liver disease at its roots"
+       ],
+       "dek": "Metabolic dysfunction-associated steatohepatitis (or MASH) is a serious form of fatty liver disease, where the inflammation is severe enough to damage the organ and cause…",
+       "pq": "We obtained an engineered bacterium that stably produces stercobilinogen from bilirubin both in vitro and in vivo and ameliorates MASH in two mouse models, providing a preclinical proof of concept for a probiotic-based intervention in MASH.",
+       "lv": 0,
+       "br": "Scientists Engineered a Gut Bacterium | to Help Fight Fatty Liver Disease",
+       "art": {
+        "url": "we-art/19j66iw.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      },
+      {
+       "t": "Scientists rank thermal-chemical PV recycling above seven rival methods",
+       "o": "Pv-Magazine",
+       "l": "https://www.pv-magazine.com/2026/12/07/scientists-rank-thermal-chemical-pv-recycling-above-seven-rival-methods/",
+       "why": "The only outlet checked that carried it",
+       "fmt": "news",
+       "tags": [
+        "Solar recycling",
+        "Photovoltaics"
+       ],
+       "dek": "Researchers from Beijing Forestry University and the Chinese Academy of Sciences in China, Queensland University of Technology in Australia, and the University…",
+       "pq": "Multidimensional assessment of recycling routes for end-of-life crystalline silicon photovoltaic modules.",
+       "art": {
+        "url": "we-art/z443xa.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      },
+      {
+       "t": "Will vibe-coded software help your research?",
+       "o": "Nature News",
+       "l": "https://www.nature.com/articles/d41586-026-03814-5",
+       "why": "The only outlet checked that carried it",
+       "fmt": "feature",
+       "tags": [
+        "AI software",
+        "Research"
+       ],
+       "pq": "The real question is no longer whether AI can reproduce existing software functionality, but whether established software companies can continue to justify the premium they charge.",
+       "lv": 2,
+       "art": {
+        "url": "we-art/a4120f.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      },
+      {
+       "t": "Who Americans filter out on dating sites is tied to an overlooked piece of state history, new study finds",
+       "o": "Psypost",
+       "l": "https://www.psypost.org/who-americans-filter-out-on-dating-sites-is-tied-to-an-overlooked-piece-of-state-history-new-study-finds/",
+       "why": "The only outlet checked that carried it",
+       "fmt": "news",
+       "tags": [
+        "Online dating",
+        "Psychology"
+       ],
+       "dek": "People living in U.S. states with historically higher rates of infectious disease tend to marry outside their racial group less often than local diversity would predict…"
+      }
+     ],
+     "mood": "calm"
+    },
+    {
+     "name": "Tech",
+     "places": 3,
+     "stories": [
+      {
+       "t": "Intel has agreed there is a Hyper-Threading flaw across multiple CPU generations, and a fix may never arrive",
+       "o": "Digital Trends",
+       "l": "https://www.digitaltrends.com/computing/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-and-a-fix-may-never-arrive/",
+       "n": 2,
+       "fmt": "news",
+       "tags": [
+        "Intel",
+        "Hyper-Threading"
+       ],
+       "also": [
+        "Intel confirms hyper-threading flaw across multiple CPU generations"
+       ],
+       "dek": "Intel has documented a Hyper-Threading flaw affecting multiple generations of its processors, with no hardware fix currently planned.",
+       "art": {
+        "url": "we-art/f6oseg.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      },
+      {
+       "t": "DOJ investigating Alice Huang for potential foreign agent violations: sources",
+       "o": "CBS News",
+       "l": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
+       "n": 4,
+       "sum": "The Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported, in a probe separate from an existing federal investigation.",
+       "sumN": 3,
+       "fmt": "news",
+       "tags": [
+        "Alice Huang",
+        "Nvidia",
+        "Megaspeed"
+       ],
+       "also": [
+        "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says"
+       ],
+       "dek": "The DOJ is reportedly investigating Alice Huang, the former Megaspeed executive linked to Nvidia CEO Jensen Huang, over possible foreign agent violations.",
+       "br": "DOJ investigating Alice Huang | for potential foreign agent violations: sources",
+       "tools": {
+        "terms": [
+         {
+          "w": "foreign agent",
+          "means": "Someone acting under the direction of a foreign government or entity, which US law generally requires to be disclosed."
+         }
+        ]
+       },
+       "plate": {
+        "kind": "number",
+        "big": "42,000",
+        "sub": "Nvidia employees"
+       }
+      }
+     ],
+     "mood": "plain"
+    },
+    {
+     "name": "Culture",
+     "places": 3,
+     "stories": [
+      {
+       "t": "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound",
+       "o": "Pitchfork",
+       "l": "https://pitchfork.com/story/godspeed-you-black-emperor-merzbow-nyc-festival-maximum-sound/",
+       "n": 3,
+       "fmt": "news",
+       "tags": [
+        "Maximum Sound",
+        "Merzbow"
+       ],
+       "also": [
+        "Maximum Sound, A New “Immersive” Music Festival, Has Godspeed You! Black Emperor, Merzbow’s US Return, Sunn O)))’s Stephen O’Malley, & More",
+        "Godspeed You! Black Emperor, Merzbow Crown Maximum Sound"
+       ],
+       "photo": {
+        "url": "https://media.pitchfork.com/photos/6b159d896788b1b6260ec2f8/2:1/w_2560%2Cc_limit/GettyImages-2175063883.jpg",
+        "credit": "Pitchfork",
+        "w": 2560,
+        "h": 1280,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "people": false,
+        "q": 4
+       },
+       "dek": "Bill Orcutt, Sarah Davachi, Purelink, and Sunn O))))’s Stephen O'Malley will also play the inaugural event in February",
+       "br": "Godspeed You! Black Emperor, Merzbow | to Headline New NYC Festival Maximum Sound"
+      },
+      {
+       "t": "Donald Trump Pardons Billie Holiday And Anuel AA",
+       "o": "Stereogum",
+       "l": "https://stereogum.com/2526669/donald-trump-pardons-billie-holiday-and-anuel-aa/news/",
+       "n": 5,
+       "fmt": "news",
+       "tags": [
+        "Trump pardons",
+        "Billie Holiday"
+       ],
+       "dek": "On December 4, the Department of Justice released another cache of pardons offered to both the famous and non-famous by President Donald Trump.",
+       "photo": {
+        "url": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/GettyImages-74274746.jpg",
+        "credit": "Stereogum",
+        "w": 1200,
+        "h": 1200,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "q": 3
+       }
+      },
+      {
+       "t": "‘Grand Theft Auto VI: The Album’ Spends Second Week Atop Billboard 200 Chart",
+       "o": "Billboard",
+       "l": "https://www.billboard.com/music/chart-beat/grand-theft-auto-iv-album-second-week-atop-billboard-200-1236396437/",
+       "n": 2,
+       "fmt": "news",
+       "tags": [
+        "Grand Theft Auto VI",
+        "Billboard 200"
+       ],
+       "sofar": [
+        "Monday: GTA VI became the first video game soundtrack to hit No. 1 on the Billboard chart."
+       ],
+       "sofarFrom": [
+        "2026-11-30"
+       ],
+       "also": [
+        "‘Grand Theft Auto 6’ Album Just Achieved First on Billboard Chart"
+       ],
+       "art": {
+        "url": "we-art/10mycp9.jpg",
+        "w": 1230,
+        "h": 738
+       },
+       "dek": "The Grand Theft Auto VI: The Album soundtrack fires up a second week at No. 1 on the Billboard 200 albums chart (dated Dec."
+      }
+     ],
+     "mood": "plain"
+    },
+    {
+     "name": "Review",
+     "places": 1,
+     "stories": []
+    },
+    {
+     "name": "Explainer",
+     "places": 1,
+     "stories": [
+      {
+       "t": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+       "o": "NPR",
+       "l": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+       "n": 25,
+       "fmt": "explainer",
+       "tags": [
+        "Gadi Eisenkot",
+        "Israel",
+        "Benjamin Netanyahu"
+       ],
+       "also": [
+        "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
+        "Eisenkot says he has reached deal to become Israel's next prime minister",
+        "Gadi Eisenkot: What to know about Yashar party leader set to be Israel’s next Prime Minister"
+       ],
+       "photo": {
+        "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcd%2F7c%2F8b6e09f44b40a7df369c45eca911%2Fap26314454336678.jpg",
+        "credit": "NPR",
+        "w": 1200,
+        "h": 800,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "q": 3
+       },
+       "dek": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's…",
+       "pq": "We have no choice but to form a new government first — an emergency government — and then continue negotiations to broaden it from a position of stability and strength.",
+       "lv": 1,
+       "br": "Gadi Eisenkot set to become Israel's next prime minister: | Here's what to know"
+      }
+     ],
+     "mood": "plain"
+    },
+    {
+     "name": "Sport",
+     "places": 1,
+     "stories": [],
+     "mood": "plain"
+    },
+    {
+     "name": "Food",
+     "places": 1,
+     "stories": [
+      {
+       "t": "You Only Need 4 Ingredients For No-Bake Christmas Cookies With A Rice Krispie Twist",
+       "o": "Chowhound",
+       "l": "https://www.chowhound.com/2334200/4-ingredient-no-bake-christmas-cookies-rice-krispie/",
+       "why": "The only outlet checked that carried it",
+       "fmt": "feature",
+       "tags": [
+        "Christmas cookies",
+        "Recipes"
+       ],
+       "dek": "These no-bake cookies are perfect for the holiday season, and they couldn't be simpler to put together. Here are the four ingredients you'll need to make them.",
+       "br": "You Only Need 4 Ingredients | For No-Bake Christmas Cookies | With A Rice Krispie Twist",
+       "art": {
+        "url": "we-art/1khvx26.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      }
+     ],
+     "mood": "calm"
+    },
+    {
+     "name": "Nature & Environment",
+     "places": 2,
+     "stories": [
+      {
+       "t": "Botswana’s trophy hunting quotas for elephants are unsustainable, new study suggests",
+       "o": "Mongabay",
+       "l": "https://news.mongabay.com/2026/12/botswanas-trophy-hunting-quotas-for-elephants-are-unsustainable-new-study-suggests/",
+       "why": "The only outlet checked that carried it",
+       "fmt": "news",
+       "tags": [
+        "Botswana",
+        "Elephants",
+        "Trophy hunting"
+       ],
+       "dek": "Elephant trophy hunting in Botswana is unsustainable because it is leading to the killing of mature male elephants that can only be replaced by animals that migrate…",
+       "pq": "No comparison between elephants and humans is exact, but imagine repeatedly removing the oldest, most experienced and socially influential men from a community – the leaders, mentors, navigators and many of the most successful fathers.",
+       "lv": 2,
+       "br": "Botswana’s trophy hunting quotas for elephants | are unsustainable, new study suggests",
+       "inline": [
+        {
+         "url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/05110220/Botswana-Elephants-Linyanti-Water-Crossing-03_RogerBorgelid.jpg",
+         "credit": "Mongabay",
+         "w": 1134,
+         "h": 756,
+         "clear": [
+          "logo",
+          "text",
+          "child",
+          "body",
+          "grief",
+          "mugshot"
+         ],
+         "by": "Claude, looked at each one",
+         "people": false,
+         "q": 5,
+         "after": 5
+        },
+        {
+         "url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/05110213/EWB-BW-ele-bulls4-photo-credit-K.Landen-scaled-1-1200x800.jpg",
+         "credit": "An elephant in Botswana. Image courtesy of K. Landen/EWB.",
+         "w": 1200,
+         "h": 800,
+         "clear": [
+          "logo",
+          "text",
+          "child",
+          "body",
+          "grief",
+          "mugshot"
+         ],
+         "by": "Claude, looked at each one",
+         "people": false,
+         "q": 4,
+         "after": 12
+        },
+        {
+         "url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/05110216/Botswana-Elephants-Okavango-Delta-From-Above-1134x800_RogerBorgelid.jpg",
+         "credit": "Mongabay",
+         "w": 1134,
+         "h": 800,
+         "clear": [
+          "logo",
+          "text",
+          "child",
+          "body",
+          "grief",
+          "mugshot"
+         ],
+         "by": "Claude, looked at each one",
+         "people": false,
+         "q": 4,
+         "after": 20
+        }
+       ],
+       "plate": {
+        "kind": "number",
+        "big": "415",
+        "sub": "trophy hunting quota"
+       }
+      },
+      {
+       "t": "Power outages to avoid wildfires are increasing, but few states require utilities to report them",
+       "o": "High Country News",
+       "l": "https://www.hcn.org/issues/58-12/power-outages-to-avoid-wildfires-are-increasing-but-few-states-require-utilities-to-report-them/",
+       "why": "The only outlet checked that carried it",
+       "fmt": "news",
+       "tags": [
+        "Wildfires",
+        "Power outages"
+       ]
+      }
+     ],
+     "mood": "plain"
+    },
+    {
+     "name": "Life",
+     "places": 1,
+     "stories": [],
+     "mood": "calm"
+    },
+    {
+     "name": "In pictures",
+     "places": 1,
+     "stories": []
+    },
+    {
+     "name": "From the archive",
+     "places": 1,
+     "stories": [
+      {
+       "t": "Why did the attack on Pearl Harbor take the United States by surprise?",
+       "o": "History Extra",
+       "l": "https://www.historyextra.com/period/second-world-war/pearl-harbor-advance-knowledge-conspiracy-theory-debunked-did-america-predict-attack-date-day/",
+       "why": "The only outlet checked that carried it",
+       "fmt": "explainer",
+       "tags": [
+        "Pearl Harbor",
+        "World War II"
+       ],
+       "dek": "The US knew, in the second half of 1941, that Japan was preparing for war in the western Pacific and south-east Asia.",
+       "br": "Why did the attack on Pearl Harbor | take the United States by surprise?",
+       "photo": {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/7/2020/12/GettyImages-138437886-f806ce0-e1796639247974.jpg?resize=1200%2C630",
+        "credit": "History Extra",
+        "w": 1200,
+        "h": 630,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "q": 3,
+        "cover": false
+       }
+      }
+     ],
+     "mood": "somber"
+    },
+    {
+     "name": "Obituary",
+     "places": 1,
+     "stories": [
+      {
+       "t": "10cc star and music video pioneer Kevin Godley dies aged 81",
+       "o": "BBC News",
+       "l": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o",
+       "n": 5,
+       "sum": "Kevin Godley, the 10cc drummer who co-wrote the band's biggest hits and directed music videos with Lol Creme, has died aged 81.",
+       "sumN": 5,
+       "fmt": "obituary",
+       "tags": [
+        "Kevin Godley",
+        "10cc"
+       ],
+       "also": [
+        "10cc drummer and pioneering video director Kevin Godley dies, aged 81",
+        "10cc drummer Kevin Godley dies aged 81",
+        "Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81",
+        "10cc drummer and co-founder Kevin Godley dies aged 81 as tributes pour in for music video pioneer"
+       ],
+       "dek": "He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.",
+       "pq": "But when you did manage to tune in, it was amazing. There was some amazing music starting to come out of America at that time. That was my secret passion.",
+       "lv": 0,
+       "tools": {
+        "nums": [
+         {
+          "n": "81",
+          "what": "Kevin Godley's age at death"
+         }
+        ]
+       },
+       "art": {
+        "url": "we-art/1q1hcnp.jpg",
+        "w": 1230,
+        "h": 738
+       },
+       "note": "Kevin Godley was a drummer and songwriter in 10cc, which reached number one in the UK in 1975 with I'm Not in Love. After he and Lol Creme left the band, the music videos they directed in the 1980s, among them Duran Duran's Girls on Film and Frankie Goes to Hollywood's Two Tribes, set new standards for the form.",
+       "noteBy": "From BBC News’s obituary"
+      }
+     ],
+     "mood": "somber"
+    },
+    {
+     "name": "Long read",
+     "places": 1,
+     "stories": [
+      {
+       "t": "Permission to belong",
+       "o": "Aeon",
+       "l": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+       "why": "The only outlet checked that carried it",
+       "fmt": "feature",
+       "tags": [
+        "Refugees",
+        "Migration"
+       ],
+       "dek": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide?",
+       "plate": {
+        "kind": "number",
+        "big": "41.6 million",
+        "sub": "refugees around the world"
+       }
+      }
+     ],
+     "mood": "calm"
+    },
+    {
+     "name": "Ideas",
+     "places": 1,
+     "stories": [
+      {
+       "t": "The neuroscience of how gaslighting makes you doubt your own mind",
+       "o": "Psyche",
+       "l": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
+       "why": "The only outlet checked that carried it",
+       "fmt": "explainer",
+       "tags": [
+        "Gaslighting",
+        "Neuroscience"
+       ],
+       "br": "The neuroscience of how gaslighting | makes you doubt your own mind",
+       "art": {
+        "url": "we-art/qn04qg.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      }
+     ],
+     "mood": "calm"
+    },
+    {
+     "name": "Back page",
+     "places": 1,
+     "stories": [
+      {
+       "t": "Uzbekistan Is Writing a New Chapter for Young Readers",
+       "o": "Reasons to Be Cheerful",
+       "l": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
+       "why": "The only outlet checked that carried it",
+       "fmt": "feature",
+       "tags": [
+        "Uzbekistan",
+        "Children's books"
+       ],
+       "dek": "As a high school student in Uzbekistan, Komiljon Ibrokhimov was frustrated by his inability to access important books in his mother tongue.",
+       "pq": "When I was a teenager, I had a problem of gaining knowledge.",
+       "lv": 2,
+       "br": "Uzbekistan Is Writing a New Chapter | for Young Readers",
+       "art": {
+        "url": "we-art/paythz.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      }
+     ],
+     "mood": "calm"
+    }
+   ]
+  },
+  {
+   "id": "int",
+   "name": "International Edition",
+   "regions": [
+    "GB",
+    "IE",
+    "AU",
+    "NZ",
+    "CA",
+    "ZA",
+    "IN",
+    "SG",
+    "DE",
+    "FR",
+    "NL",
+    "BE",
+    "SE",
+    "NO",
+    "DK",
+    "FI",
+    "ES",
+    "IT",
+    "PT",
+    "PL",
+    "JP",
+    "KR",
+    "BR",
+    "MX",
+    "AR",
+    "CL",
+    "AE",
+    "NG",
+    "KE",
+    "PH"
+   ],
+   "fallback": false,
+   "cover": {
+    "lead": [
+     0,
+     6
+    ],
+    "mood": "ordinary",
+    "shape": "tri",
+    "accent": null,
+    "photo": {
+     "url": "https://s.france24.com/media/display/ab44269c-f1b3-11f1-bed3-bb901a9e300d/w:1024/p:16x9/AFP-20261206-AA-06122026-3075707-v1-HighRes-DemonstratorsMarchInMexicoCityToDem.jpg",
+     "credit": "France 24",
+     "w": 1024,
+     "h": 576,
+     "clear": [
+      "logo",
+      "text",
+      "child",
+      "body",
+      "grief",
+      "mugshot"
+     ],
+     "by": "Claude, looked at each one",
+     "people": false,
+     "q": 4
+    },
+    "logo": "top",
+    "photoNote": "The most reported stories of the day had no photograph that could be printed, so the cover carries the best one from the news pages: Around the world, reported by 3 newsrooms.",
+    "frame": true
+   },
+   "sections": [
+    {
+     "name": "Around the world",
+     "places": 7,
+     "stories": [
+      {
+       "t": "Gambia's President Adama Barrow secures controversial third term",
+       "o": "Le Monde in English",
+       "l": "https://www.lemonde.fr/en/international/article/2026/12/06/gambia-s-president-adama-barrow-secures-controversial-third-term_6796825_4.html",
+       "n": 8,
+       "sum": "Gambia's President Adama Barrow was re-elected, results showed on Sunday, winning a third term over six challengers.",
+       "sumN": 9,
+       "fmt": "news",
+       "tags": [
+        "Gambia",
+        "Adama Barrow"
+       ],
+       "also": [
+        "Gambia's Barrow holds off six challengers to win third term as president"
+       ],
+       "dek": "Barrow was seen as the favorite, in part due to his administration's record of building roads and expanding infrastructure.",
+       "photo": {
+        "url": "https://img.lemde.fr/2026/12/06/0/0/4864/3243/664/0/75/0/5a67f7d_ftp-1-8x7ja82ylxnn-2026-12-06t221430z-1739962912-rc2k2pak5n7l-rtrmadp-3-gambia-election.JPG",
+        "credit": "Le Monde in English",
+        "w": 664,
+        "h": 443,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "q": 4
+       }
+      },
+      {
+       "t": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+       "o": "BBC World",
+       "l": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+       "n": 25,
+       "sum": "Chuck Schumer, the Senate Democratic leader, announced on Sunday that he will not seek re-election in 2028, ending a career in elected office of nearly five decades.",
+       "sumN": 17,
+       "fmt": "news",
+       "tags": [
+        "Chuck Schumer",
+        "Senate Democrats"
+       ],
+       "sofar": [
+        "Tuesday: Senate Democrats were to elect leaders as Van Hollen took on Schumer."
+       ],
+       "sofarFrom": [
+        "2026-12-01"
+       ],
+       "also": [
+        "WATCH: Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028",
+        "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader",
+        "US Senate Democratic leader Chuck Schumer to step down in 2028"
+       ],
+       "dek": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+       "br": "Democratic Senate leader Chuck Schumer | will not seek re-election in 2028"
+      },
+      {
+       "t": "US military kills 2 in strike on alleged drug boat in Caribbean",
+       "o": "The Guardian World",
+       "l": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+       "n": 7,
+       "fmt": "news",
+       "tags": [
+        "Caribbean boat strikes",
+        "US military"
+       ],
+       "also": [
+        "U.S. military kills 2 people in strike on alleged drug boat",
+        "US military kills 2 in latest strike on suspected drug boat in Caribbean",
+        "US military kills 2 in Caribbean boat strike",
+        "US military says strike on alleged drug boat in Caribbean killed two, pushing death toll to at least 248"
+       ],
+       "dek": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused…"
+      },
+      {
+       "t": "Malaysia confirms the search for missing MH370 plane has resumed",
+       "o": "The Independent",
+       "l": "https://www.independent.co.uk/asia/southeast-asia/mh370-flight-malaysia-airlines-search-update-b3097956.html",
+       "n": 20,
+       "fmt": "news",
+       "tags": [
+        "MH370",
+        "Malaysia"
+       ],
+       "also": [
+        "Malaysia confirms MH370 search has resumed",
+        "Malaysia confirms new search for missing flight MH370 underway",
+        "Transport ministry confirms MH370 search resumed for 3rd phase",
+        "Search for Malaysia Airlines flight MH370 resumes 12 years after disappearance"
+       ],
+       "dek": "Families say they remain ‘hopeful’ that the renewed search effort will bring them closer to answers",
+       "pq": "We remain hopeful that this renewed search effort will bring us closer to the answers we have all been waiting for.",
+       "lv": 0,
+       "inline": [
+        {
+         "url": "https://static.independent.co.uk/2024/03/07/02/Malaysia_Missing_Plane_10_Years_89712.jpg?quality=85&width=1200&auto=webp",
+         "credit": "The Independent",
+         "w": 1200,
+         "h": 800,
+         "clear": [
+          "logo",
+          "text",
+          "child",
+          "body",
+          "grief",
+          "mugshot"
+         ],
+         "by": "Claude, looked at each one",
+         "people": false,
+         "q": 3,
+         "after": 10
+        }
+       ],
+       "art": {
+        "url": "we-art/pgfgys.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      },
+      {
+       "t": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+       "o": "Tribune",
+       "l": "https://tribune.com.pk/story/2644188/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year",
+       "n": 4,
+       "sum": "Meta said it removed more than 1.5 million Australian teen accounts in the first year of the under-16 social media ban, while the communications minister said too many kids remain online.",
+       "sumN": 3,
+       "fmt": "news",
+       "tags": [
+        "Meta",
+        "Australia",
+        "Social media ban"
+       ],
+       "also": [
+        "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters"
+       ],
+       "dek": "Tech company is using AI to identify more underage accounts but Australian communications minister says there are ‘still too many kids on social media’ More than 1.5m…"
+      },
+      {
+       "t": "Tamil Nadu CM Vijay to depart for Oslo to take part in 2026 Nobel Peace Prize event",
+       "o": "Hindustan Times",
+       "l": "https://www.hindustantimes.com/india-news/tamil-nadu-cm-vijay-to-depart-for-oslo-to-take-part-in-2026-nobel-peace-prize-event-101796632301295.html",
+       "n": 3,
+       "sum": "Tamil Nadu Chief Minister C Joseph Vijay leaves Chennai on Monday night for Oslo to attend the 2026 Nobel Peace Prize presentation, on a trip running from December 7 to 12.",
+       "sumN": 3,
+       "fmt": "news",
+       "tags": [
+        "Vijay",
+        "Nobel Peace Prize",
+        "Tamil Nadu"
+       ],
+       "also": [
+        "Vijay to Leave for Oslo, to Take Part in Nobel Peace Prize Event",
+        "TN CM Vijay to leave for Oslo, to take part in Nobel Peace Prize event"
+       ]
+      },
+      {
+       "t": "Thousands take to Mexico's streets to protest electoral rules",
+       "o": "France 24",
+       "l": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
+       "n": 3,
+       "fmt": "news",
+       "tags": [
+        "Mexico",
+        "Protests",
+        "Elections"
+       ],
+       "also": [
+        "Thousands flood Mexico streets in protest over election rules"
+       ],
+       "photo": {
+        "url": "https://s.france24.com/media/display/ab44269c-f1b3-11f1-bed3-bb901a9e300d/w:1024/p:16x9/AFP-20261206-AA-06122026-3075707-v1-HighRes-DemonstratorsMarchInMexicoCityToDem.jpg",
+        "credit": "France 24",
+        "w": 1024,
+        "h": 576,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "people": false,
+        "q": 4
+       },
+       "dek": "Thousands marched Sunday in Mexico City and nationwide demanding the appointment of an independent electoral authority ahead of Mexico's pivotal legislative elections…"
+      }
+     ],
+     "mood": "plain"
+    },
+    {
+     "name": "America",
+     "places": 3,
+     "stories": [
+      {
+       "t": "GOP midterm losses mean new openings and risks for potential 2028 presidential candidates",
+       "o": "PBS NewsHour",
+       "l": "https://www.pbs.org/newshour/politics/gop-midterm-losses-mean-new-openings-and-risks-for-potential-2028-presidential-candidates",
+       "n": 3,
+       "fmt": "analysis",
+       "tags": [
+        "2028 election",
+        "Republican Party"
+       ],
+       "also": [
+        "Republican midterm losses bring new openings – and risks – for 2028 US presidential candidates"
+       ],
+       "dek": "Sensing an opening, politicians who had previously demurred or tiptoed around pursuing their ambitions are now reconsidering their options.",
+       "pq": "Three months ago JD Vance was the prohibitive favorite: Sitting VP, got all the advantages. And then November happens.",
+       "lv": 2,
+       "br": "GOP midterm losses mean new openings | and risks for potential 2028 presidential candidates",
+       "photo": {
+        "url": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-01T184759Z_2103981198_RC26ZOA3UPZO_RTRMADP_3_USA-VANCE-1024x683.jpg",
+        "credit": "PBS NewsHour",
+        "w": 1024,
+        "h": 683,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "q": 2
+       }
+      },
+      {
+       "t": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes south",
+       "o": "NBC News",
+       "l": "https://www.nbcnews.com/weather/tornadoes/tornado-injures-least-25-arkansas-dangerous-storm-system-pushes-south-rcna613237",
+       "n": 2,
+       "sum": "A tornado struck Siloam Springs in northwestern Arkansas on Sunday, injuring at least 25 people and destroying or damaging more than 200 buildings.",
+       "sumN": 5,
+       "fmt": "news",
+       "tags": [
+        "Arkansas tornado",
+        "Severe weather"
+       ],
+       "also": [
+        "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South"
+       ],
+       "dek": "A strong tornado whipped through a small city in northwestern Arkansas Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people…",
+       "pq": "I was pretty mesmerized — I always wanted to see a tornado, and I got a front row seat.",
+       "lv": 2,
+       "photo": {
+        "url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-760w,f_avif,q_auto:best/rockcms/2026-12/261207-arkansas-mb-0809-8d893b.jpg",
+        "credit": "NBC News",
+        "w": 760,
+        "h": 507,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "people": false,
+        "q": 4
+       }
+      },
+      {
+       "t": "Congress faces crunch time for government funding",
+       "o": "Semafor",
+       "l": "https://www.semafor.com/article/12/07/2026/congress-faces-crunch-time-for-government-funding",
+       "n": 2,
+       "fmt": "news",
+       "tags": [
+        "Government shutdown",
+        "Congress"
+       ],
+       "also": [
+        "Funding crunch time"
+       ],
+       "dek": "Lawmakers are staring down a Friday government funding deadline to avert a shutdown. Some have floated a year-end megabill that would hitch funding to annual defense…",
+       "pq": "I’m coming from a state where they just do it. They ram it down our throats all the time with no remorse.",
+       "art": {
+        "url": "we-art/d71oqe.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      }
+     ],
+     "mood": "plain"
+    },
+    {
+     "name": "Business",
+     "places": 3,
+     "stories": [
+      {
+       "t": "UN raises 2027 aid appeal to $37 billion as Ebola and strong El Niño fuel needs",
+       "o": "BusinessWorld Online",
+       "l": "https://bworldonline.com/world/2026/12/07/799231/un-raises-2027-aid-appeal-to-37-billion-as-ebola-and-strong-el-nino-fuel-needs/",
+       "n": 3,
+       "sum": "The United Nations said on Monday it is seeking $37 billion in aid for 2027, raising its target because of rising costs and humanitarian needs, including Ebola and El Niño.",
+       "sumN": 2,
+       "fmt": "news",
+       "tags": [
+        "UN aid appeal",
+        "Ebola",
+        "El Niño"
+       ],
+       "also": [
+        "UN raises 2027 aid appeal to US$37 billion as Ebola, El Nino fuel needs"
+       ],
+       "dek": "GENEVA — The United Nations (UN) aid branch said on Monday it is seeking $37 billion in 2027, raising its target due to both rising costs and humanitarian needs…",
+       "pq": "The last two years have been dominated by funding cuts, insecurity, crippling restrictions on humanitarian access and rising costs, and the consequences have been tragic for millions of people.",
+       "lv": 0,
+       "br": "UN raises 2027 aid appeal to $37 billion | as Ebola and strong El Niño fuel needs",
+       "art": {
+        "url": "we-art/l39y0h.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      },
+      {
+       "t": "Norway's government limits future Arctic oil drilling to secure backing for budget",
+       "o": "Straits Times",
+       "l": "https://www.straitstimes.com/world/europe/norway-government-in-last-minute-budget-talks-to-avert-collapse",
+       "n": 2,
+       "sum": "Norway will further restrict where oil companies can explore in the Arctic in future, under a budget deal concluded by the minority Labour government.",
+       "sumN": 2,
+       "fmt": "news",
+       "tags": [
+        "Norway",
+        "Arctic oil",
+        "Budget"
+       ],
+       "photo": {
+        "url": "https://cassette.sphdigital.com.sg/image/straitstimes/c7b239ae1aa8e8b260c10a32c54476a7bc8cf803ff3a0319c08d66f401bbd3ee",
+        "credit": "Straits Times",
+        "w": 1140,
+        "h": 760,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "q": 3,
+        "focus": [
+         55,
+         30
+        ]
+       }
+      },
+      {
+       "t": "UK watchdogs set 2028 deadline for tokenised markets overhaul",
+       "o": "City A.M.",
+       "l": "https://www.cityam.com/uk-watchdogs-set-2028-deadline-for-tokenised-markets-overhaul/",
+       "n": 2,
+       "fmt": "news",
+       "tags": [
+        "Tokenised assets",
+        "UK financial regulation"
+       ],
+       "dek": "The UK’s top financial watchdogs have published an 18-point roadmap to transition digital assets from experimental sandboxes into mainstream financial markets by 2028.",
+       "art": {
+        "url": "we-art/2tiuuo.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      }
+     ],
+     "mood": "plain"
+    },
+    {
+     "name": "Science & Health",
+     "places": 3,
+     "stories": [
+      {
+       "t": "Scientists Engineered a Gut Bacterium to Help Fight Fatty Liver Disease",
+       "o": "ScienceAlert",
+       "l": "https://www.sciencealert.com/scientists-engineered-a-gut-bacterium-to-help-fight-fatty-liver-disease",
+       "n": 2,
+       "fmt": "news",
+       "tags": [
+        "Fatty liver disease",
+        "Gut bacteria"
+       ],
+       "also": [
+        "A common vitamin could help fight fatty liver disease at its roots"
+       ],
+       "dek": "Metabolic dysfunction-associated steatohepatitis (or MASH) is a serious form of fatty liver disease, where the inflammation is severe enough to damage the organ and cause…",
+       "pq": "We obtained an engineered bacterium that stably produces stercobilinogen from bilirubin both in vitro and in vivo and ameliorates MASH in two mouse models, providing a preclinical proof of concept for a probiotic-based intervention in MASH.",
+       "lv": 0,
+       "br": "Scientists Engineered a Gut Bacterium | to Help Fight Fatty Liver Disease",
+       "art": {
+        "url": "we-art/19j66iw.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      },
+      {
+       "t": "Scientists rank thermal-chemical PV recycling above seven rival methods",
+       "o": "Pv-Magazine",
+       "l": "https://www.pv-magazine.com/2026/12/07/scientists-rank-thermal-chemical-pv-recycling-above-seven-rival-methods/",
+       "why": "The only outlet checked that carried it",
+       "fmt": "news",
+       "tags": [
+        "Solar recycling",
+        "Photovoltaics"
+       ],
+       "dek": "Researchers from Beijing Forestry University and the Chinese Academy of Sciences in China, Queensland University of Technology in Australia, and the University…",
+       "pq": "Multidimensional assessment of recycling routes for end-of-life crystalline silicon photovoltaic modules.",
+       "art": {
+        "url": "we-art/z443xa.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      },
+      {
+       "t": "Will vibe-coded software help your research?",
+       "o": "Nature News",
+       "l": "https://www.nature.com/articles/d41586-026-03814-5",
+       "why": "The only outlet checked that carried it",
+       "fmt": "feature",
+       "tags": [
+        "AI software",
+        "Research"
+       ],
+       "pq": "The real question is no longer whether AI can reproduce existing software functionality, but whether established software companies can continue to justify the premium they charge.",
+       "lv": 2,
+       "art": {
+        "url": "we-art/a4120f.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      }
+     ],
+     "mood": "calm"
+    },
+    {
+     "name": "Tech",
+     "places": 3,
+     "stories": [
+      {
+       "t": "Intel has agreed there is a Hyper-Threading flaw across multiple CPU generations, and a fix may never arrive",
+       "o": "Digital Trends",
+       "l": "https://www.digitaltrends.com/computing/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-and-a-fix-may-never-arrive/",
+       "n": 2,
+       "fmt": "news",
+       "tags": [
+        "Intel",
+        "Hyper-Threading"
+       ],
+       "also": [
+        "Intel confirms hyper-threading flaw across multiple CPU generations"
+       ],
+       "dek": "Intel has documented a Hyper-Threading flaw affecting multiple generations of its processors, with no hardware fix currently planned.",
+       "art": {
+        "url": "we-art/f6oseg.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      },
+      {
+       "t": "DOJ investigating Alice Huang for potential foreign agent violations: sources",
+       "o": "CBS News",
+       "l": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
+       "n": 4,
+       "sum": "The Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported, in a probe separate from an existing federal investigation.",
+       "sumN": 3,
+       "fmt": "news",
+       "tags": [
+        "Alice Huang",
+        "Nvidia",
+        "Megaspeed"
+       ],
+       "also": [
+        "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says"
+       ],
+       "dek": "The DOJ is reportedly investigating Alice Huang, the former Megaspeed executive linked to Nvidia CEO Jensen Huang, over possible foreign agent violations.",
+       "br": "DOJ investigating Alice Huang | for potential foreign agent violations: sources"
+      }
+     ],
+     "mood": "plain"
+    },
+    {
+     "name": "Culture",
+     "places": 3,
+     "stories": [
+      {
+       "t": "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound",
+       "o": "Pitchfork",
+       "l": "https://pitchfork.com/story/godspeed-you-black-emperor-merzbow-nyc-festival-maximum-sound/",
+       "n": 3,
+       "fmt": "news",
+       "tags": [
+        "Maximum Sound",
+        "Merzbow"
+       ],
+       "also": [
+        "Maximum Sound, A New “Immersive” Music Festival, Has Godspeed You! Black Emperor, Merzbow’s US Return, Sunn O)))’s Stephen O’Malley, & More",
+        "Godspeed You! Black Emperor, Merzbow Crown Maximum Sound"
+       ],
+       "photo": {
+        "url": "https://media.pitchfork.com/photos/6b159d896788b1b6260ec2f8/2:1/w_2560%2Cc_limit/GettyImages-2175063883.jpg",
+        "credit": "Pitchfork",
+        "w": 2560,
+        "h": 1280,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "people": false,
+        "q": 4
+       },
+       "dek": "Bill Orcutt, Sarah Davachi, Purelink, and Sunn O))))’s Stephen O'Malley will also play the inaugural event in February",
+       "br": "Godspeed You! Black Emperor, Merzbow | to Headline New NYC Festival Maximum Sound"
+      },
+      {
+       "t": "Donald Trump Pardons Billie Holiday And Anuel AA",
+       "o": "Stereogum",
+       "l": "https://stereogum.com/2526669/donald-trump-pardons-billie-holiday-and-anuel-aa/news/",
+       "n": 5,
+       "fmt": "news",
+       "tags": [
+        "Trump pardons",
+        "Billie Holiday"
+       ],
+       "dek": "On December 4, the Department of Justice released another cache of pardons offered to both the famous and non-famous by President Donald Trump.",
+       "photo": {
+        "url": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/GettyImages-74274746.jpg",
+        "credit": "Stereogum",
+        "w": 1200,
+        "h": 1200,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "q": 3
+       }
+      },
+      {
+       "t": "‘Grand Theft Auto VI: The Album’ Spends Second Week Atop Billboard 200 Chart",
+       "o": "Billboard",
+       "l": "https://www.billboard.com/music/chart-beat/grand-theft-auto-iv-album-second-week-atop-billboard-200-1236396437/",
+       "n": 2,
+       "fmt": "news",
+       "tags": [
+        "Grand Theft Auto VI",
+        "Billboard 200"
+       ],
+       "sofar": [
+        "Monday: GTA VI became the first video game soundtrack to hit No. 1 on the Billboard chart."
+       ],
+       "sofarFrom": [
+        "2026-11-30"
+       ],
+       "also": [
+        "‘Grand Theft Auto 6’ Album Just Achieved First on Billboard Chart"
+       ],
+       "art": {
+        "url": "we-art/10mycp9.jpg",
+        "w": 1230,
+        "h": 738
+       },
+       "dek": "The Grand Theft Auto VI: The Album soundtrack fires up a second week at No. 1 on the Billboard 200 albums chart (dated Dec."
+      }
+     ],
+     "mood": "plain"
+    },
+    {
+     "name": "Review",
+     "places": 1,
+     "stories": []
+    },
+    {
+     "name": "Explainer",
+     "places": 1,
+     "stories": [
+      {
+       "t": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+       "o": "NPR",
+       "l": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+       "n": 25,
+       "fmt": "explainer",
+       "tags": [
+        "Gadi Eisenkot",
+        "Israel",
+        "Benjamin Netanyahu"
+       ],
+       "also": [
+        "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
+        "Eisenkot says he has reached deal to become Israel's next prime minister",
+        "Gadi Eisenkot: What to know about Yashar party leader set to be Israel’s next Prime Minister"
+       ],
+       "photo": {
+        "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/1200/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcd%2F7c%2F8b6e09f44b40a7df369c45eca911%2Fap26314454336678.jpg",
+        "credit": "NPR",
+        "w": 1200,
+        "h": 800,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "q": 3
+       },
+       "dek": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's…",
+       "pq": "We have no choice but to form a new government first — an emergency government — and then continue negotiations to broaden it from a position of stability and strength.",
+       "lv": 1,
+       "br": "Gadi Eisenkot set to become Israel's next prime minister: | Here's what to know"
+      }
+     ],
+     "mood": "plain"
+    },
+    {
+     "name": "Sport",
+     "places": 1,
+     "stories": [],
+     "mood": "plain"
+    },
+    {
+     "name": "Food",
+     "places": 1,
+     "stories": [
+      {
+       "t": "You Only Need 4 Ingredients For No-Bake Christmas Cookies With A Rice Krispie Twist",
+       "o": "Chowhound",
+       "l": "https://www.chowhound.com/2334200/4-ingredient-no-bake-christmas-cookies-rice-krispie/",
+       "why": "The only outlet checked that carried it",
+       "fmt": "feature",
+       "tags": [
+        "Christmas cookies",
+        "Recipes"
+       ],
+       "dek": "These no-bake cookies are perfect for the holiday season, and they couldn't be simpler to put together. Here are the four ingredients you'll need to make them.",
+       "br": "You Only Need 4 Ingredients | For No-Bake Christmas Cookies | With A Rice Krispie Twist",
+       "art": {
+        "url": "we-art/1khvx26.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      }
+     ],
+     "mood": "calm"
+    },
+    {
+     "name": "Nature & Environment",
+     "places": 2,
+     "stories": [
+      {
+       "t": "Botswana’s trophy hunting quotas for elephants are unsustainable, new study suggests",
+       "o": "Mongabay",
+       "l": "https://news.mongabay.com/2026/12/botswanas-trophy-hunting-quotas-for-elephants-are-unsustainable-new-study-suggests/",
+       "why": "The only outlet checked that carried it",
+       "fmt": "news",
+       "tags": [
+        "Botswana",
+        "Elephants",
+        "Trophy hunting"
+       ],
+       "dek": "Elephant trophy hunting in Botswana is unsustainable because it is leading to the killing of mature male elephants that can only be replaced by animals that migrate…",
+       "pq": "No comparison between elephants and humans is exact, but imagine repeatedly removing the oldest, most experienced and socially influential men from a community – the leaders, mentors, navigators and many of the most successful fathers.",
+       "lv": 2,
+       "br": "Botswana’s trophy hunting quotas for elephants | are unsustainable, new study suggests",
+       "inline": [
+        {
+         "url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/05110220/Botswana-Elephants-Linyanti-Water-Crossing-03_RogerBorgelid.jpg",
+         "credit": "Mongabay",
+         "w": 1134,
+         "h": 756,
+         "clear": [
+          "logo",
+          "text",
+          "child",
+          "body",
+          "grief",
+          "mugshot"
+         ],
+         "by": "Claude, looked at each one",
+         "people": false,
+         "q": 5,
+         "after": 5
+        },
+        {
+         "url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/05110213/EWB-BW-ele-bulls4-photo-credit-K.Landen-scaled-1-1200x800.jpg",
+         "credit": "An elephant in Botswana. Image courtesy of K. Landen/EWB.",
+         "w": 1200,
+         "h": 800,
+         "clear": [
+          "logo",
+          "text",
+          "child",
+          "body",
+          "grief",
+          "mugshot"
+         ],
+         "by": "Claude, looked at each one",
+         "people": false,
+         "q": 4,
+         "after": 12
+        },
+        {
+         "url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/05110216/Botswana-Elephants-Okavango-Delta-From-Above-1134x800_RogerBorgelid.jpg",
+         "credit": "Mongabay",
+         "w": 1134,
+         "h": 800,
+         "clear": [
+          "logo",
+          "text",
+          "child",
+          "body",
+          "grief",
+          "mugshot"
+         ],
+         "by": "Claude, looked at each one",
+         "people": false,
+         "q": 4,
+         "after": 20
+        }
+       ]
+      },
+      {
+       "t": "Power outages to avoid wildfires are increasing, but few states require utilities to report them",
+       "o": "High Country News",
+       "l": "https://www.hcn.org/issues/58-12/power-outages-to-avoid-wildfires-are-increasing-but-few-states-require-utilities-to-report-them/",
+       "why": "The only outlet checked that carried it",
+       "fmt": "news",
+       "tags": [
+        "Wildfires",
+        "Power outages"
+       ]
+      }
+     ],
+     "mood": "plain"
+    },
+    {
+     "name": "Life",
+     "places": 1,
+     "stories": [],
+     "mood": "calm"
+    },
+    {
+     "name": "In pictures",
+     "places": 1,
+     "stories": []
+    },
+    {
+     "name": "From the archive",
+     "places": 1,
+     "stories": [
+      {
+       "t": "Why did the attack on Pearl Harbor take the United States by surprise?",
+       "o": "History Extra",
+       "l": "https://www.historyextra.com/period/second-world-war/pearl-harbor-advance-knowledge-conspiracy-theory-debunked-did-america-predict-attack-date-day/",
+       "why": "The only outlet checked that carried it",
+       "fmt": "explainer",
+       "tags": [
+        "Pearl Harbor",
+        "World War II"
+       ],
+       "dek": "The US knew, in the second half of 1941, that Japan was preparing for war in the western Pacific and south-east Asia.",
+       "br": "Why did the attack on Pearl Harbor | take the United States by surprise?",
+       "photo": {
+        "url": "https://images.production.immediate.co.uk/volatile/sites/7/2020/12/GettyImages-138437886-f806ce0-e1796639247974.jpg?resize=1200%2C630",
+        "credit": "History Extra",
+        "w": 1200,
+        "h": 630,
+        "clear": [
+         "logo",
+         "text",
+         "child",
+         "body",
+         "grief",
+         "mugshot"
+        ],
+        "by": "Claude, looked at each one",
+        "q": 3,
+        "cover": false
+       }
+      }
+     ],
+     "mood": "somber"
+    },
+    {
+     "name": "Obituary",
+     "places": 1,
+     "stories": [
+      {
+       "t": "10cc star and music video pioneer Kevin Godley dies aged 81",
+       "o": "BBC News",
+       "l": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o",
+       "n": 5,
+       "sum": "Kevin Godley, the 10cc drummer who co-wrote the band's biggest hits and directed music videos with Lol Creme, has died aged 81.",
+       "sumN": 5,
+       "fmt": "obituary",
+       "tags": [
+        "Kevin Godley",
+        "10cc"
+       ],
+       "also": [
+        "10cc drummer and pioneering video director Kevin Godley dies, aged 81",
+        "10cc drummer Kevin Godley dies aged 81",
+        "Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81",
+        "10cc drummer and co-founder Kevin Godley dies aged 81 as tributes pour in for music video pioneer"
+       ],
+       "dek": "He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.",
+       "pq": "But when you did manage to tune in, it was amazing. There was some amazing music starting to come out of America at that time. That was my secret passion.",
+       "lv": 0,
+       "art": {
+        "url": "we-art/1q1hcnp.jpg",
+        "w": 1230,
+        "h": 738
+       },
+       "note": "Kevin Godley was a drummer and songwriter in 10cc, which reached number one in the UK in 1975 with I'm Not in Love. After he and Lol Creme left the band, the music videos they directed in the 1980s, among them Duran Duran's Girls on Film and Frankie Goes to Hollywood's Two Tribes, set new standards for the form.",
+       "noteBy": "From BBC News’s obituary"
+      }
+     ],
+     "mood": "somber"
+    },
+    {
+     "name": "Long read",
+     "places": 1,
+     "stories": [
+      {
+       "t": "Permission to belong",
+       "o": "Aeon",
+       "l": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+       "why": "The only outlet checked that carried it",
+       "fmt": "feature",
+       "tags": [
+        "Refugees",
+        "Migration"
+       ],
+       "dek": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide?"
+      }
+     ],
+     "mood": "calm"
+    },
+    {
+     "name": "Ideas",
+     "places": 1,
+     "stories": [
+      {
+       "t": "The neuroscience of how gaslighting makes you doubt your own mind",
+       "o": "Psyche",
+       "l": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
+       "why": "The only outlet checked that carried it",
+       "fmt": "explainer",
+       "tags": [
+        "Gaslighting",
+        "Neuroscience"
+       ],
+       "br": "The neuroscience of how gaslighting | makes you doubt your own mind",
+       "art": {
+        "url": "we-art/qn04qg.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      }
+     ],
+     "mood": "calm"
+    },
+    {
+     "name": "Back page",
+     "places": 1,
+     "stories": [
+      {
+       "t": "Uzbekistan Is Writing a New Chapter for Young Readers",
+       "o": "Reasons to Be Cheerful",
+       "l": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
+       "why": "The only outlet checked that carried it",
+       "fmt": "feature",
+       "tags": [
+        "Uzbekistan",
+        "Children's books"
+       ],
+       "dek": "As a high school student in Uzbekistan, Komiljon Ibrokhimov was frustrated by his inability to access important books in his mother tongue.",
+       "pq": "When I was a teenager, I had a problem of gaining knowledge.",
+       "lv": 2,
+       "br": "Uzbekistan Is Writing a New Chapter | for Young Readers",
+       "art": {
+        "url": "we-art/paythz.jpg",
+        "w": 1230,
+        "h": 738
+       }
+      }
+     ],
+     "mood": "calm"
+    }
+   ]
+  }
+ ],
+ "desk3": {
+  "good": [
+   {
+    "l": "https://www.sciencealert.com/scientists-engineered-a-gut-bacterium-to-help-fight-fatty-liver-disease",
+    "t": "Scientists Engineered a Gut Bacterium to Help Fight Fatty Liver Disease"
+   },
+   {
+    "l": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
+    "t": "Uzbekistan Is Writing a New Chapter for Young Readers"
+   }
+  ],
+  "num": [
+   {
+    "l": "https://bworldonline.com/world/2026/12/07/799231/un-raises-2027-aid-appeal-to-37-billion-as-ebola-and-strong-el-nino-fuel-needs/",
+    "t": "UN raises 2027 aid appeal to $37 billion as Ebola and strong El Niño fuel needs",
+    "n": "$37 billion"
+   },
+   {
+    "l": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+    "t": "US military kills 2 in strike on alleged drug boat in Caribbean",
+    "n": "2"
+   }
+  ],
+  "filler": []
+ },
+ "week": {
+  "from": "2026-12-01",
+  "to": "2026-12-07",
+  "stories": [
+   {
+    "d": "2026-12-04",
+    "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "o": "BBC World",
+    "l": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+    "th": 1
+   },
+   {
+    "d": "2026-12-02",
+    "t": "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
+    "o": "Axios Markets",
+    "l": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
+    "th": 1
+   },
+   {
+    "d": "2026-12-07",
+    "t": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+    "o": "NPR",
+    "l": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+    "th": 2
+   },
+   {
+    "d": "2026-12-06",
+    "t": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+    "o": "Al Jazeera",
+    "l": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+    "th": 3
+   },
+   {
+    "d": "2026-12-05",
+    "t": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "o": "BBC World",
+    "l": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+    "th": 3
+   },
+   {
+    "d": "2026-12-05",
+    "t": "US Supreme Court will not stop Fort Hood attacker's execution",
+    "o": "BBC World",
+    "l": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
+    "th": 4
+   },
+   {
+    "d": "2026-12-03",
+    "t": "US Senate unanimously passes Epstein-related bill and sends it to Trump",
+    "o": "The Guardian US",
+    "l": "https://www.theguardian.com/us-news/2026/dec/02/senate-pass-epstein-files-transparency-act-ii",
+    "th": 5
+   },
+   {
+    "d": "2026-12-05",
+    "t": "US economy unexpectedly shed 6,000 jobs in November",
+    "o": "Fox Business",
+    "l": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+    "th": 6
+   },
+   {
+    "d": "2026-12-05",
+    "t": "China fired satellite weapon at missile in unprecedented space test",
+    "o": "The Japan Times",
+    "l": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/",
+    "th": 7
+   },
+   {
+    "d": "2026-12-01",
+    "t": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+    "o": "The Guardian World",
+    "l": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+    "th": 8
+   }
+  ]
+ },
+ "brief": [
+  {
+   "l": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+   "o": "NPR",
+   "say": "In Israel, opposition leader Gadi Eisenkot says he has reached agreement to form an emergency government. That paves the way for a Knesset vote that would oust Benjamin Netanyahu."
+  },
+  {
+   "l": "https://www.straitstimes.com/world/united-states/us-military-says-f-16-went-down-in-the-mid-east-after-incorrect-targeting-by-another-us-aircraft",
+   "o": "Straits Times",
+   "say": "The US military says an F-16 crashed near the Strait of Hormuz after incorrect targeting by another US aircraft. The incident came amid Iranian drone and missile threats in the area."
+  },
+  {
+   "l": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
+   "o": "France 24",
+   "say": "In Mexico, thousands marched in Mexico City and dozens of other cities on Sunday. They demanded an independent electoral authority ahead of the country's legislative elections."
+  },
+  {
+   "l": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o",
+   "o": "BBC News",
+   "say": "Kevin Godley, the 10cc drummer who co-wrote the band's biggest hits, has died aged 81. He also directed music videos with Lol Creme, including for U2 and Duran Duran."
+  }
+ ],
+ "say": [
+  [
+   "Izaguirre",
+   "ee-sah-GEE-reh"
+  ],
+  [
+   "Joaquin",
+   "wah-KEEN"
+  ],
+  [
+   "Huang",
+   "hwahng"
+  ],
+  [
+   "Banjul",
+   "ban-JOOL"
+  ],
+  [
+   "Rohingya",
+   "roh-HING-yuh"
+  ],
+  [
+   "Gahr Store",
+   "gar STUR-eh"
+  ],
+  [
+   "Vnukovo",
+   "vnoo-KOH-vuh"
+  ],
+  [
+   "Xeon",
+   "ZEE-on"
+  ],
+  [
+   "Morena",
+   "moh-REH-nah"
+  ],
+  [
+   "Paseo de la Reforma",
+   "pah-SAY-oh day lah reh-FOR-mah"
+  ],
+  [
+   "Hormuz",
+   "hor-MOOZ"
+  ],
+  [
+   "Anuel AA",
+   "ah-noo-EL double A"
+  ],
+  [
+   "Sunn O)))",
+   "sun"
+  ]
+ ],
+ "read": [
+  [
+   "10cc",
+   "ten C C"
+  ],
+  [
+   "EF3",
+   "E F three"
+  ],
+  [
+   "MH370",
+   "M H three seventy"
+  ],
+  [
+   "N874TW",
+   "N eight seven four T W"
+  ],
+  [
+   "757-200",
+   "seven fifty-seven two hundred"
+  ],
+  [
+   "No. 1",
+   "number one"
+  ]
+ ],
+ "quote": {
+  "text": "An investment in knowledge pays the best interest.",
+  "who": "Benjamin Franklin",
+  "src": ""
+ }
+}
